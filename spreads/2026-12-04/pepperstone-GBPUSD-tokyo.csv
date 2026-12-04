@@ -1,0 +1,13 @@
+timestamp_utc,broker,symbol,bid,ask,spread,unit,feed_type,source
+2026-12-04T01:55:56.053Z,pepperstone,GBPUSD,1.29629,1.29633,0.4,pips,unspecified,broker-published
+2026-12-04T01:56:03.323Z,pepperstone,GBPUSD,1.29629,1.29631,0.2,pips,unspecified,broker-published
+2026-12-04T01:56:10.640Z,pepperstone,GBPUSD,1.29619,1.29623,0.4,pips,unspecified,broker-published
+2026-12-04T01:56:17.942Z,pepperstone,GBPUSD,1.29619,1.29622,0.3,pips,unspecified,broker-published
+2026-12-04T01:56:25.199Z,pepperstone,GBPUSD,1.29618,1.2962,0.2,pips,unspecified,broker-published
+2026-12-04T01:56:32.497Z,pepperstone,GBPUSD,1.29619,1.29621,0.2,pips,unspecified,broker-published
+2026-12-04T01:56:39.755Z,pepperstone,GBPUSD,1.29618,1.2962,0.2,pips,unspecified,broker-published
+2026-12-04T01:56:47.081Z,pepperstone,GBPUSD,1.29612,1.29613,0.1,pips,unspecified,broker-published
+2026-12-04T01:56:54.366Z,pepperstone,GBPUSD,1.29612,1.29613,0.1,pips,unspecified,broker-published
+2026-12-04T01:57:01.737Z,pepperstone,GBPUSD,1.29613,1.29614,0.1,pips,unspecified,broker-published
+2026-12-04T01:57:09.044Z,pepperstone,GBPUSD,1.2961,1.29613,0.3,pips,unspecified,broker-published
+2026-12-04T01:57:16.277Z,pepperstone,GBPUSD,1.29612,1.29612,0,pips,unspecified,broker-published

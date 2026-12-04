@@ -149,11 +149,11 @@
    "max": 0.9,
    "p10": 0,
    "p90": 0.3,
-   "samples": 2328,
-   "windows": 195,
-   "days": 73,
+   "samples": 2340,
+   "windows": 196,
+   "days": 74,
    "firstDate": "2026-08-14",
-   "lastDate": "2026-12-03",
+   "lastDate": "2026-12-04",
    "unit": "pips"
   },
   "pepperstone/USDJPY": {
@@ -162,11 +162,11 @@
    "max": 0.7,
    "p10": 0.1,
    "p90": 0.3,
-   "samples": 2328,
-   "windows": 195,
-   "days": 73,
+   "samples": 2340,
+   "windows": 196,
+   "days": 74,
    "firstDate": "2026-08-14",
-   "lastDate": "2026-12-03",
+   "lastDate": "2026-12-04",
    "unit": "pips"
   },
   "pepperstone/XAUUSD": {
@@ -175,11 +175,11 @@
    "max": 0.9,
    "p10": 0.08,
    "p90": 0.14,
-   "samples": 2340,
-   "windows": 196,
-   "days": 73,
+   "samples": 2352,
+   "windows": 197,
+   "days": 74,
    "firstDate": "2026-08-14",
-   "lastDate": "2026-12-03",
+   "lastDate": "2026-12-04",
    "unit": "usd"
   }
  }
