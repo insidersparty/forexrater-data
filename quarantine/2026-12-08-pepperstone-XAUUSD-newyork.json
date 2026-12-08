@@ -2,100 +2,100 @@
  "broker": "pepperstone",
  "symbol": "XAUUSD",
  "session": "newyork",
- "reason": "newyork: sampled at 2026-12-08T01:12:58.322Z (01h UTC), outside New York 12:00-21:00 UTC (rollover 21:00+ excluded). The scheduled slot was delivered late, so this window is not newyork data. QUARANTINED.",
+ "reason": "newyork: sampled at 2026-12-08T23:03:06.383Z (23h UTC), outside New York 12:00-21:00 UTC (rollover 21:00+ excluded). The scheduled slot was delivered late, so this window is not newyork data. QUARANTINED.",
  "sessionWindow": {
   "ok": false,
   "session": "newyork",
-  "sampledAtUtc": "2026-12-08T01:12:58.322Z",
-  "hour": 1,
+  "sampledAtUtc": "2026-12-08T23:03:06.383Z",
+  "hour": 23,
   "window": "New York 12:00-21:00 UTC (rollover 21:00+ excluded)",
-  "reason": "newyork: sampled at 2026-12-08T01:12:58.322Z (01h UTC), outside New York 12:00-21:00 UTC (rollover 21:00+ excluded). The scheduled slot was delivered late, so this window is not newyork data. QUARANTINED."
+  "reason": "newyork: sampled at 2026-12-08T23:03:06.383Z (23h UTC), outside New York 12:00-21:00 UTC (rollover 21:00+ excluded). The scheduled slot was delivered late, so this window is not newyork data. QUARANTINED."
  },
  "rows": [
   {
-   "t": "2026-12-08T01:12:14.481Z",
-   "bid": 3773.22,
-   "ask": 3773.37,
-   "spread": 0.15,
+   "t": "2026-12-08T23:02:23.553Z",
+   "bid": 3757.15,
+   "ask": 3757.32,
+   "spread": 0.17,
    "unit": "usd"
   },
   {
-   "t": "2026-12-08T01:12:21.842Z",
-   "bid": 3774.07,
-   "ask": 3774.21,
+   "t": "2026-12-08T23:02:30.676Z",
+   "bid": 3757.59,
+   "ask": 3757.73,
    "spread": 0.14,
    "unit": "usd"
   },
   {
-   "t": "2026-12-08T01:12:29.093Z",
-   "bid": 3774.81,
-   "ask": 3774.95,
+   "t": "2026-12-08T23:02:37.780Z",
+   "bid": 3757.96,
+   "ask": 3758.1,
    "spread": 0.14,
    "unit": "usd"
   },
   {
-   "t": "2026-12-08T01:12:36.353Z",
-   "bid": 3775.13,
-   "ask": 3775.27,
+   "t": "2026-12-08T23:02:44.864Z",
+   "bid": 3758.33,
+   "ask": 3758.47,
    "spread": 0.14,
    "unit": "usd"
   },
   {
-   "t": "2026-12-08T01:12:43.686Z",
-   "bid": 3773.94,
-   "ask": 3774.08,
+   "t": "2026-12-08T23:02:52.063Z",
+   "bid": 3758.19,
+   "ask": 3758.33,
    "spread": 0.14,
    "unit": "usd"
   },
   {
-   "t": "2026-12-08T01:12:50.979Z",
-   "bid": 3774.02,
-   "ask": 3774.16,
+   "t": "2026-12-08T23:02:59.212Z",
+   "bid": 3758.07,
+   "ask": 3758.21,
    "spread": 0.14,
    "unit": "usd"
   },
   {
-   "t": "2026-12-08T01:12:58.322Z",
-   "bid": 3774.41,
-   "ask": 3774.55,
+   "t": "2026-12-08T23:03:06.383Z",
+   "bid": 3756.6,
+   "ask": 3756.74,
    "spread": 0.14,
    "unit": "usd"
   },
   {
-   "t": "2026-12-08T01:13:05.606Z",
-   "bid": 3773.97,
-   "ask": 3774.11,
+   "t": "2026-12-08T23:03:13.548Z",
+   "bid": 3757.29,
+   "ask": 3757.43,
    "spread": 0.14,
    "unit": "usd"
   },
   {
-   "t": "2026-12-08T01:13:12.880Z",
-   "bid": 3773.82,
-   "ask": 3773.96,
+   "t": "2026-12-08T23:03:20.747Z",
+   "bid": 3757.52,
+   "ask": 3757.66,
    "spread": 0.14,
    "unit": "usd"
   },
   {
-   "t": "2026-12-08T01:13:20.189Z",
-   "bid": 3774.53,
-   "ask": 3774.67,
+   "t": "2026-12-08T23:03:28.009Z",
+   "bid": 3757.83,
+   "ask": 3757.97,
    "spread": 0.14,
    "unit": "usd"
   },
   {
-   "t": "2026-12-08T01:13:27.437Z",
-   "bid": 3774.97,
-   "ask": 3775.11,
-   "spread": 0.14,
+   "t": "2026-12-08T23:03:35.163Z",
+   "bid": 3757.04,
+   "ask": 3757.21,
+   "spread": 0.17,
    "unit": "usd"
   },
   {
-   "t": "2026-12-08T01:13:34.694Z",
-   "bid": 3774.36,
-   "ask": 3774.52,
-   "spread": 0.16,
+   "t": "2026-12-08T23:03:42.357Z",
+   "bid": 3756.49,
+   "ask": 3756.62,
+   "spread": 0.13,
    "unit": "usd"
   }
  ],
- "quarantinedAt": "2026-12-08T01:13:34.696Z"
+ "quarantinedAt": "2026-12-08T23:03:42.360Z"
 }

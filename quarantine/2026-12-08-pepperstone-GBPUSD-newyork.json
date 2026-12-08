@@ -2,100 +2,100 @@
  "broker": "pepperstone",
  "symbol": "GBPUSD",
  "session": "newyork",
- "reason": "newyork: sampled at 2026-12-08T01:12:58.322Z (01h UTC), outside New York 12:00-21:00 UTC (rollover 21:00+ excluded). The scheduled slot was delivered late, so this window is not newyork data. QUARANTINED.",
+ "reason": "newyork: sampled at 2026-12-08T23:03:06.383Z (23h UTC), outside New York 12:00-21:00 UTC (rollover 21:00+ excluded). The scheduled slot was delivered late, so this window is not newyork data. QUARANTINED.",
  "sessionWindow": {
   "ok": false,
   "session": "newyork",
-  "sampledAtUtc": "2026-12-08T01:12:58.322Z",
-  "hour": 1,
+  "sampledAtUtc": "2026-12-08T23:03:06.383Z",
+  "hour": 23,
   "window": "New York 12:00-21:00 UTC (rollover 21:00+ excluded)",
-  "reason": "newyork: sampled at 2026-12-08T01:12:58.322Z (01h UTC), outside New York 12:00-21:00 UTC (rollover 21:00+ excluded). The scheduled slot was delivered late, so this window is not newyork data. QUARANTINED."
+  "reason": "newyork: sampled at 2026-12-08T23:03:06.383Z (23h UTC), outside New York 12:00-21:00 UTC (rollover 21:00+ excluded). The scheduled slot was delivered late, so this window is not newyork data. QUARANTINED."
  },
  "rows": [
   {
-   "t": "2026-12-08T01:12:14.481Z",
-   "bid": 1.29916,
-   "ask": 1.2992,
-   "spread": 0.4,
+   "t": "2026-12-08T23:02:23.553Z",
+   "bid": 1.3015,
+   "ask": 1.30152,
+   "spread": 0.2,
    "unit": "pips"
   },
   {
-   "t": "2026-12-08T01:12:21.842Z",
-   "bid": 1.29919,
-   "ask": 1.29922,
-   "spread": 0.3,
+   "t": "2026-12-08T23:02:30.676Z",
+   "bid": 1.30151,
+   "ask": 1.30153,
+   "spread": 0.2,
    "unit": "pips"
   },
   {
-   "t": "2026-12-08T01:12:29.093Z",
-   "bid": 1.29922,
-   "ask": 1.29923,
+   "t": "2026-12-08T23:02:37.780Z",
+   "bid": 1.30151,
+   "ask": 1.30151,
+   "spread": 0,
+   "unit": "pips"
+  },
+  {
+   "t": "2026-12-08T23:02:44.864Z",
+   "bid": 1.30151,
+   "ask": 1.30151,
+   "spread": 0,
+   "unit": "pips"
+  },
+  {
+   "t": "2026-12-08T23:02:52.063Z",
+   "bid": 1.30151,
+   "ask": 1.30151,
+   "spread": 0,
+   "unit": "pips"
+  },
+  {
+   "t": "2026-12-08T23:02:59.212Z",
+   "bid": 1.30151,
+   "ask": 1.30151,
+   "spread": 0,
+   "unit": "pips"
+  },
+  {
+   "t": "2026-12-08T23:03:06.383Z",
+   "bid": 1.30141,
+   "ask": 1.30143,
+   "spread": 0.2,
+   "unit": "pips"
+  },
+  {
+   "t": "2026-12-08T23:03:13.548Z",
+   "bid": 1.3014,
+   "ask": 1.30142,
+   "spread": 0.2,
+   "unit": "pips"
+  },
+  {
+   "t": "2026-12-08T23:03:20.747Z",
+   "bid": 1.30141,
+   "ask": 1.30142,
    "spread": 0.1,
    "unit": "pips"
   },
   {
-   "t": "2026-12-08T01:12:36.353Z",
-   "bid": 1.29923,
-   "ask": 1.29926,
-   "spread": 0.3,
+   "t": "2026-12-08T23:03:28.009Z",
+   "bid": 1.30141,
+   "ask": 1.30142,
+   "spread": 0.1,
    "unit": "pips"
   },
   {
-   "t": "2026-12-08T01:12:43.686Z",
-   "bid": 1.29923,
-   "ask": 1.29925,
-   "spread": 0.2,
+   "t": "2026-12-08T23:03:35.163Z",
+   "bid": 1.30141,
+   "ask": 1.30142,
+   "spread": 0.1,
    "unit": "pips"
   },
   {
-   "t": "2026-12-08T01:12:50.979Z",
-   "bid": 1.29921,
-   "ask": 1.29923,
-   "spread": 0.2,
-   "unit": "pips"
-  },
-  {
-   "t": "2026-12-08T01:12:58.322Z",
-   "bid": 1.29921,
-   "ask": 1.29923,
-   "spread": 0.2,
-   "unit": "pips"
-  },
-  {
-   "t": "2026-12-08T01:13:05.606Z",
-   "bid": 1.29918,
-   "ask": 1.29921,
-   "spread": 0.3,
-   "unit": "pips"
-  },
-  {
-   "t": "2026-12-08T01:13:12.880Z",
-   "bid": 1.29913,
-   "ask": 1.29916,
-   "spread": 0.3,
-   "unit": "pips"
-  },
-  {
-   "t": "2026-12-08T01:13:20.189Z",
-   "bid": 1.29912,
-   "ask": 1.29915,
-   "spread": 0.3,
-   "unit": "pips"
-  },
-  {
-   "t": "2026-12-08T01:13:27.437Z",
-   "bid": 1.29913,
-   "ask": 1.29915,
-   "spread": 0.2,
-   "unit": "pips"
-  },
-  {
-   "t": "2026-12-08T01:13:34.694Z",
-   "bid": 1.29913,
-   "ask": 1.29915,
-   "spread": 0.2,
+   "t": "2026-12-08T23:03:42.357Z",
+   "bid": 1.30141,
+   "ask": 1.30142,
+   "spread": 0.1,
    "unit": "pips"
   }
  ],
- "quarantinedAt": "2026-12-08T01:13:34.696Z"
+ "quarantinedAt": "2026-12-08T23:03:42.360Z"
 }
