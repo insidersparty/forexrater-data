@@ -1,0 +1,13 @@
+timestamp_utc,broker,symbol,bid,ask,spread,unit,feed_type,source
+2026-12-14T15:29:43.532Z,pepperstone,EURUSD,1.07462,1.07463,0.1,pips,unspecified,broker-published
+2026-12-14T15:29:50.706Z,pepperstone,EURUSD,1.07463,1.07464,0.1,pips,unspecified,broker-published
+2026-12-14T15:29:57.909Z,pepperstone,EURUSD,1.07472,1.07472,0,pips,unspecified,broker-published
+2026-12-14T15:30:05.139Z,pepperstone,EURUSD,1.07466,1.07467,0.1,pips,unspecified,broker-published
+2026-12-14T15:30:12.334Z,pepperstone,EURUSD,1.07464,1.07465,0.1,pips,unspecified,broker-published
+2026-12-14T15:30:19.533Z,pepperstone,EURUSD,1.07462,1.07463,0.1,pips,unspecified,broker-published
+2026-12-14T15:30:26.768Z,pepperstone,EURUSD,1.07462,1.07463,0.1,pips,unspecified,broker-published
+2026-12-14T15:30:33.907Z,pepperstone,EURUSD,1.07464,1.07464,0,pips,unspecified,broker-published
+2026-12-14T15:30:41.048Z,pepperstone,EURUSD,1.07468,1.07469,0.1,pips,unspecified,broker-published
+2026-12-14T15:30:48.283Z,pepperstone,EURUSD,1.07466,1.07467,0.1,pips,unspecified,broker-published
+2026-12-14T15:30:55.401Z,pepperstone,EURUSD,1.07465,1.07466,0.1,pips,unspecified,broker-published
+2026-12-14T15:31:02.606Z,pepperstone,EURUSD,1.07452,1.07453,0.1,pips,unspecified,broker-published
