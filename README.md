@@ -235,9 +235,9 @@ above; its low success rate is the block, not a quality failure.
 | dukascopy | XAGUSD | 109 | 140 | 44% | 2026-10-08 | ⚠ WALLED — provider behind an AWS WAF bot challenge since 2026-10-08; collection halted, not evaded |
 | dukascopy | XAUUSD | 112 | 140 | 44% | 2026-10-08 | ⚠ WALLED — provider behind an AWS WAF bot challenge since 2026-10-08; collection halted, not evaded |
 | pepperstone | EURUSD | 14 | 11 | 56% | 2026-08-26 | ⏸ parked |
-| pepperstone | GBPUSD | 198 | 54 | 79% | 2026-12-04 | ok |
-| pepperstone | USDJPY | 198 | 54 | 79% | 2026-12-04 | ok |
-| pepperstone | XAUUSD | 199 | 53 | 79% | 2026-12-04 | ok |
+| pepperstone | GBPUSD | 199 | 54 | 79% | 2026-12-16 | ok |
+| pepperstone | USDJPY | 199 | 54 | 79% | 2026-12-16 | ok |
+| pepperstone | XAUUSD | 200 | 53 | 79% | 2026-12-16 | ok |
 
 - **dukascopy/BRENTUSD** — only 0/12 samples (min 8) — window too thin to publish
 - **dukascopy/BTCUSD** — only 0/12 samples (min 8) — window too thin to publish
