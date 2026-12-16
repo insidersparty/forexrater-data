@@ -2,100 +2,100 @@
  "broker": "pepperstone",
  "symbol": "USDJPY",
  "session": "london",
- "reason": "london: sampled at 2026-12-16T03:04:01.508Z (03h UTC), outside London 07:00-18:00 UTC. The scheduled slot was delivered late, so this window is not london data. QUARANTINED.",
+ "reason": "london: sampled at 2026-12-16T18:12:34.054Z (18h UTC), outside London 07:00-18:00 UTC. The scheduled slot was delivered late, so this window is not london data. QUARANTINED.",
  "sessionWindow": {
   "ok": false,
   "session": "london",
-  "sampledAtUtc": "2026-12-16T03:04:01.508Z",
-  "hour": 3,
+  "sampledAtUtc": "2026-12-16T18:12:34.054Z",
+  "hour": 18,
   "window": "London 07:00-18:00 UTC",
-  "reason": "london: sampled at 2026-12-16T03:04:01.508Z (03h UTC), outside London 07:00-18:00 UTC. The scheduled slot was delivered late, so this window is not london data. QUARANTINED."
+  "reason": "london: sampled at 2026-12-16T18:12:34.054Z (18h UTC), outside London 07:00-18:00 UTC. The scheduled slot was delivered late, so this window is not london data. QUARANTINED."
  },
  "rows": [
   {
-   "t": "2026-12-16T03:03:17.693Z",
-   "bid": 161.908,
-   "ask": 161.911,
-   "spread": 0.3,
+   "t": "2026-12-16T18:11:50.476Z",
+   "bid": 162.239,
+   "ask": 162.24,
+   "spread": 0.1,
    "unit": "pips"
   },
   {
-   "t": "2026-12-16T03:03:25.022Z",
-   "bid": 161.914,
-   "ask": 161.916,
+   "t": "2026-12-16T18:11:57.755Z",
+   "bid": 162.239,
+   "ask": 162.24,
+   "spread": 0.1,
+   "unit": "pips"
+  },
+  {
+   "t": "2026-12-16T18:12:05.038Z",
+   "bid": 162.235,
+   "ask": 162.237,
    "spread": 0.2,
    "unit": "pips"
   },
   {
-   "t": "2026-12-16T03:03:32.335Z",
-   "bid": 161.911,
-   "ask": 161.914,
+   "t": "2026-12-16T18:12:12.300Z",
+   "bid": 162.23,
+   "ask": 162.233,
    "spread": 0.3,
    "unit": "pips"
   },
   {
-   "t": "2026-12-16T03:03:39.613Z",
-   "bid": 161.916,
-   "ask": 161.918,
-   "spread": 0.2,
-   "unit": "pips"
-  },
-  {
-   "t": "2026-12-16T03:03:46.873Z",
-   "bid": 161.912,
-   "ask": 161.916,
-   "spread": 0.4,
-   "unit": "pips"
-  },
-  {
-   "t": "2026-12-16T03:03:54.167Z",
-   "bid": 161.914,
-   "ask": 161.917,
+   "t": "2026-12-16T18:12:19.558Z",
+   "bid": 162.223,
+   "ask": 162.226,
    "spread": 0.3,
    "unit": "pips"
   },
   {
-   "t": "2026-12-16T03:04:01.508Z",
-   "bid": 161.914,
-   "ask": 161.917,
-   "spread": 0.3,
-   "unit": "pips"
-  },
-  {
-   "t": "2026-12-16T03:04:08.702Z",
-   "bid": 161.914,
-   "ask": 161.916,
+   "t": "2026-12-16T18:12:26.816Z",
+   "bid": 162.227,
+   "ask": 162.229,
    "spread": 0.2,
    "unit": "pips"
   },
   {
-   "t": "2026-12-16T03:04:15.958Z",
-   "bid": 161.91,
-   "ask": 161.912,
-   "spread": 0.2,
+   "t": "2026-12-16T18:12:34.054Z",
+   "bid": 162.235,
+   "ask": 162.236,
+   "spread": 0.1,
    "unit": "pips"
   },
   {
-   "t": "2026-12-16T03:04:23.331Z",
-   "bid": 161.909,
-   "ask": 161.912,
-   "spread": 0.3,
+   "t": "2026-12-16T18:12:41.337Z",
+   "bid": 162.232,
+   "ask": 162.233,
+   "spread": 0.1,
    "unit": "pips"
   },
   {
-   "t": "2026-12-16T03:04:30.609Z",
-   "bid": 161.908,
-   "ask": 161.91,
-   "spread": 0.2,
+   "t": "2026-12-16T18:12:48.516Z",
+   "bid": 162.232,
+   "ask": 162.233,
+   "spread": 0.1,
    "unit": "pips"
   },
   {
-   "t": "2026-12-16T03:04:37.920Z",
-   "bid": 161.908,
-   "ask": 161.909,
+   "t": "2026-12-16T18:12:55.900Z",
+   "bid": 162.234,
+   "ask": 162.235,
+   "spread": 0.1,
+   "unit": "pips"
+  },
+  {
+   "t": "2026-12-16T18:13:03.129Z",
+   "bid": 162.231,
+   "ask": 162.232,
+   "spread": 0.1,
+   "unit": "pips"
+  },
+  {
+   "t": "2026-12-16T18:13:10.387Z",
+   "bid": 162.227,
+   "ask": 162.228,
    "spread": 0.1,
    "unit": "pips"
   }
  ],
- "quarantinedAt": "2026-12-16T03:04:37.922Z"
+ "quarantinedAt": "2026-12-16T18:13:10.391Z"
 }
