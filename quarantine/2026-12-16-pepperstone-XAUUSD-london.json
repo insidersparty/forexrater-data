@@ -1,0 +1,101 @@
+{
+ "broker": "pepperstone",
+ "symbol": "XAUUSD",
+ "session": "london",
+ "reason": "london: sampled at 2026-12-16T03:04:01.508Z (03h UTC), outside London 07:00-18:00 UTC. The scheduled slot was delivered late, so this window is not london data. QUARANTINED.",
+ "sessionWindow": {
+  "ok": false,
+  "session": "london",
+  "sampledAtUtc": "2026-12-16T03:04:01.508Z",
+  "hour": 3,
+  "window": "London 07:00-18:00 UTC",
+  "reason": "london: sampled at 2026-12-16T03:04:01.508Z (03h UTC), outside London 07:00-18:00 UTC. The scheduled slot was delivered late, so this window is not london data. QUARANTINED."
+ },
+ "rows": [
+  {
+   "t": "2026-12-16T03:03:17.693Z",
+   "bid": 3692.7,
+   "ask": 3692.84,
+   "spread": 0.14,
+   "unit": "usd"
+  },
+  {
+   "t": "2026-12-16T03:03:25.022Z",
+   "bid": 3693.04,
+   "ask": 3693.18,
+   "spread": 0.14,
+   "unit": "usd"
+  },
+  {
+   "t": "2026-12-16T03:03:32.335Z",
+   "bid": 3693.16,
+   "ask": 3693.3,
+   "spread": 0.14,
+   "unit": "usd"
+  },
+  {
+   "t": "2026-12-16T03:03:39.613Z",
+   "bid": 3692.54,
+   "ask": 3692.68,
+   "spread": 0.14,
+   "unit": "usd"
+  },
+  {
+   "t": "2026-12-16T03:03:46.873Z",
+   "bid": 3692.58,
+   "ask": 3692.72,
+   "spread": 0.14,
+   "unit": "usd"
+  },
+  {
+   "t": "2026-12-16T03:03:54.167Z",
+   "bid": 3692.64,
+   "ask": 3692.78,
+   "spread": 0.14,
+   "unit": "usd"
+  },
+  {
+   "t": "2026-12-16T03:04:01.508Z",
+   "bid": 3693.83,
+   "ask": 3693.97,
+   "spread": 0.14,
+   "unit": "usd"
+  },
+  {
+   "t": "2026-12-16T03:04:08.702Z",
+   "bid": 3693.32,
+   "ask": 3693.46,
+   "spread": 0.14,
+   "unit": "usd"
+  },
+  {
+   "t": "2026-12-16T03:04:15.958Z",
+   "bid": 3693.02,
+   "ask": 3693.16,
+   "spread": 0.14,
+   "unit": "usd"
+  },
+  {
+   "t": "2026-12-16T03:04:23.331Z",
+   "bid": 3693.1,
+   "ask": 3693.23,
+   "spread": 0.13,
+   "unit": "usd"
+  },
+  {
+   "t": "2026-12-16T03:04:30.609Z",
+   "bid": 3694.16,
+   "ask": 3694.3,
+   "spread": 0.14,
+   "unit": "usd"
+  },
+  {
+   "t": "2026-12-16T03:04:37.920Z",
+   "bid": 3692.74,
+   "ask": 3692.88,
+   "spread": 0.14,
+   "unit": "usd"
+  }
+ ],
+ "quarantinedAt": "2026-12-16T03:04:37.922Z"
+}
