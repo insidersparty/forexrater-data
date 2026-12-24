@@ -1,0 +1,13 @@
+timestamp_utc,broker,symbol,bid,ask,spread,unit,feed_type,source
+2026-12-24T14:59:29.380Z,pepperstone,XAUUSD,3642.19,3642.34,0.15,usd,unspecified,broker-published
+2026-12-24T14:59:36.576Z,pepperstone,XAUUSD,3641.21,3641.37,0.16,usd,unspecified,broker-published
+2026-12-24T14:59:43.776Z,pepperstone,XAUUSD,3640.68,3640.82,0.14,usd,unspecified,broker-published
+2026-12-24T14:59:50.950Z,pepperstone,XAUUSD,3640.42,3640.56,0.14,usd,unspecified,broker-published
+2026-12-24T14:59:58.120Z,pepperstone,XAUUSD,3640.45,3640.62,0.17,usd,unspecified,broker-published
+2026-12-24T15:00:05.410Z,pepperstone,XAUUSD,3640.54,3640.68,0.14,usd,unspecified,broker-published
+2026-12-24T15:00:12.611Z,pepperstone,XAUUSD,3641.26,3641.4,0.14,usd,unspecified,broker-published
+2026-12-24T15:00:19.805Z,pepperstone,XAUUSD,3640.85,3640.99,0.14,usd,unspecified,broker-published
+2026-12-24T15:00:27.021Z,pepperstone,XAUUSD,3640.95,3641.09,0.14,usd,unspecified,broker-published
+2026-12-24T15:00:34.334Z,pepperstone,XAUUSD,3641.09,3641.23,0.14,usd,unspecified,broker-published
+2026-12-24T15:00:41.541Z,pepperstone,XAUUSD,3641.91,3642.05,0.14,usd,unspecified,broker-published
+2026-12-24T15:00:48.751Z,pepperstone,XAUUSD,3642.25,3642.39,0.14,usd,unspecified,broker-published
