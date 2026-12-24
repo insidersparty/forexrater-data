@@ -1,0 +1,13 @@
+timestamp_utc,broker,symbol,bid,ask,spread,unit,feed_type,source
+2026-12-24T07:16:52.306Z,pepperstone,USDJPY,161.887,161.89,0.3,pips,unspecified,broker-published
+2026-12-24T07:16:59.462Z,pepperstone,USDJPY,161.888,161.89,0.2,pips,unspecified,broker-published
+2026-12-24T07:17:06.772Z,pepperstone,USDJPY,161.877,161.882,0.5,pips,unspecified,broker-published
+2026-12-24T07:17:13.934Z,pepperstone,USDJPY,161.876,161.879,0.3,pips,unspecified,broker-published
+2026-12-24T07:17:21.075Z,pepperstone,USDJPY,161.881,161.883,0.2,pips,unspecified,broker-published
+2026-12-24T07:17:28.273Z,pepperstone,USDJPY,161.883,161.888,0.5,pips,unspecified,broker-published
+2026-12-24T07:17:35.430Z,pepperstone,USDJPY,161.893,161.896,0.3,pips,unspecified,broker-published
+2026-12-24T07:17:42.581Z,pepperstone,USDJPY,161.891,161.894,0.3,pips,unspecified,broker-published
+2026-12-24T07:17:49.724Z,pepperstone,USDJPY,161.893,161.896,0.3,pips,unspecified,broker-published
+2026-12-24T07:17:56.996Z,pepperstone,USDJPY,161.89,161.893,0.3,pips,unspecified,broker-published
+2026-12-24T07:18:04.138Z,pepperstone,USDJPY,161.893,161.896,0.3,pips,unspecified,broker-published
+2026-12-24T07:18:11.304Z,pepperstone,USDJPY,161.895,161.897,0.2,pips,unspecified,broker-published
