@@ -1,0 +1,100 @@
+{
+ "broker": "pepperstone",
+ "symbol": "GBPUSD",
+ "session": "tokyo",
+ "reason": "pepperstone/GBPUSD (tokyo): every sample identical and zero — indistinguishable from a parse that produced 0. QUARANTINED.",
+ "gate": {
+  "ok": false,
+  "mode": "degenerate",
+  "median": 0,
+  "ratio": null,
+  "reason": "pepperstone/GBPUSD (tokyo): every sample identical and zero — indistinguishable from a parse that produced 0. QUARANTINED."
+ },
+ "rows": [
+  {
+   "t": "2027-01-01T08:01:33.977Z",
+   "bid": 1.26742,
+   "ask": 1.26742,
+   "spread": 0,
+   "unit": "pips"
+  },
+  {
+   "t": "2027-01-01T08:01:41.365Z",
+   "bid": 1.26742,
+   "ask": 1.26742,
+   "spread": 0,
+   "unit": "pips"
+  },
+  {
+   "t": "2027-01-01T08:01:48.751Z",
+   "bid": 1.26742,
+   "ask": 1.26742,
+   "spread": 0,
+   "unit": "pips"
+  },
+  {
+   "t": "2027-01-01T08:01:56.158Z",
+   "bid": 1.26742,
+   "ask": 1.26742,
+   "spread": 0,
+   "unit": "pips"
+  },
+  {
+   "t": "2027-01-01T08:02:03.530Z",
+   "bid": 1.26742,
+   "ask": 1.26742,
+   "spread": 0,
+   "unit": "pips"
+  },
+  {
+   "t": "2027-01-01T08:02:10.946Z",
+   "bid": 1.26742,
+   "ask": 1.26742,
+   "spread": 0,
+   "unit": "pips"
+  },
+  {
+   "t": "2027-01-01T08:02:18.271Z",
+   "bid": 1.26742,
+   "ask": 1.26742,
+   "spread": 0,
+   "unit": "pips"
+  },
+  {
+   "t": "2027-01-01T08:02:25.661Z",
+   "bid": 1.26742,
+   "ask": 1.26742,
+   "spread": 0,
+   "unit": "pips"
+  },
+  {
+   "t": "2027-01-01T08:02:33.071Z",
+   "bid": 1.26742,
+   "ask": 1.26742,
+   "spread": 0,
+   "unit": "pips"
+  },
+  {
+   "t": "2027-01-01T08:02:40.612Z",
+   "bid": 1.26742,
+   "ask": 1.26742,
+   "spread": 0,
+   "unit": "pips"
+  },
+  {
+   "t": "2027-01-01T08:02:48.132Z",
+   "bid": 1.26742,
+   "ask": 1.26742,
+   "spread": 0,
+   "unit": "pips"
+  },
+  {
+   "t": "2027-01-01T08:02:55.579Z",
+   "bid": 1.26742,
+   "ask": 1.26742,
+   "spread": 0,
+   "unit": "pips"
+  }
+ ],
+ "quarantinedAt": "2027-01-01T08:02:55.581Z"
+}

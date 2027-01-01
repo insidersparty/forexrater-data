@@ -162,11 +162,11 @@
    "max": 0.7,
    "p10": 0.1,
    "p90": 0.3,
-   "samples": 2736,
-   "windows": 229,
-   "days": 86,
+   "samples": 2748,
+   "windows": 230,
+   "days": 87,
    "firstDate": "2026-08-14",
-   "lastDate": "2026-12-31",
+   "lastDate": "2027-01-01",
    "unit": "pips"
   },
   "pepperstone/XAUUSD": {
@@ -175,11 +175,11 @@
    "max": 0.9,
    "p10": 0.08,
    "p90": 0.14,
-   "samples": 2748,
-   "windows": 230,
-   "days": 86,
+   "samples": 2760,
+   "windows": 231,
+   "days": 87,
    "firstDate": "2026-08-14",
-   "lastDate": "2026-12-31",
+   "lastDate": "2027-01-01",
    "unit": "usd"
   }
  }
