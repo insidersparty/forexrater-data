@@ -1,0 +1,13 @@
+timestamp_utc,broker,symbol,bid,ask,spread,unit,feed_type,source
+2027-01-01T19:25:25.752Z,pepperstone,XAUUSD,3577.49,3577.65,0.16,usd,unspecified,broker-published
+2027-01-01T19:25:32.905Z,pepperstone,XAUUSD,3577.49,3577.65,0.16,usd,unspecified,broker-published
+2027-01-01T19:25:40.083Z,pepperstone,XAUUSD,3577.49,3577.65,0.16,usd,unspecified,broker-published
+2027-01-01T19:25:47.241Z,pepperstone,XAUUSD,3577.49,3577.65,0.16,usd,unspecified,broker-published
+2027-01-01T19:25:54.426Z,pepperstone,XAUUSD,3577.49,3577.65,0.16,usd,unspecified,broker-published
+2027-01-01T19:26:01.619Z,pepperstone,XAUUSD,3577.49,3577.65,0.16,usd,unspecified,broker-published
+2027-01-01T19:26:08.772Z,pepperstone,XAUUSD,3577.49,3577.65,0.16,usd,unspecified,broker-published
+2027-01-01T19:26:15.949Z,pepperstone,XAUUSD,3577.49,3577.65,0.16,usd,unspecified,broker-published
+2027-01-01T19:26:23.099Z,pepperstone,XAUUSD,3577.49,3577.65,0.16,usd,unspecified,broker-published
+2027-01-01T19:26:30.386Z,pepperstone,XAUUSD,3577.49,3577.65,0.16,usd,unspecified,broker-published
+2027-01-01T19:26:37.587Z,pepperstone,XAUUSD,3577.49,3577.65,0.16,usd,unspecified,broker-published
+2027-01-01T19:26:44.719Z,pepperstone,XAUUSD,3577.49,3577.65,0.16,usd,unspecified,broker-published
